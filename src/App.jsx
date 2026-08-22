@@ -22,7 +22,7 @@ function App() {
 
       <Education />
 
-      <Contact />
+     
 
     </main>
   );
